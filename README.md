@@ -59,3 +59,21 @@ See the project-screenshots folder.
 Department: Computer Science and Engineering
 
 Academic Year: 2026-2027
+
+## Application Screenshots
+
+### Home Page
+![Home Page](project-screenshots/Home_Page.png)
+
+### Legitimate URL Detection
+![Legitimate URL](project-screenshots/Legitimate_URL.png)
+
+### Phishing Detection
+![Phishing Detection](project-screenshots/Phishing_Detection.png)
+
+### Model Performance Dashboard
+![Model Dashboard](project-screenshots/Model_Dashboard.png)
+
+
+
+
